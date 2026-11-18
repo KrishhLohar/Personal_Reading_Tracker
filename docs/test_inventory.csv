@@ -1,0 +1,6 @@
+test_id,requirement_id,scenario,test_method,actual_status
+T2-01,R2-01,Reject blank title and impossible page values,test_t2_01_validation,Passed
+T2-02,R2-02,Record sessions on month boundary and verify totals,test_t2_02_month_boundary,Passed
+T2-03,R2-03,Join tags without multiplying session totals,test_t2_03_tags_do_not_multiply,Passed
+T2-04,R2-04,Restart and confirm persistence,test_t2_04_process_restart,Passed
+T2-05,R2-05,Update status and ensure completed view reflects it,test_t2_05_explicit_status,Passed

@@ -1,0 +1,26 @@
+erDiagram
+    BOOKS ||--o{ BOOK_TAGS : "has"
+    TAGS ||--o{ BOOK_TAGS : "labels"
+    BOOKS ||--o{ READING_SESSIONS : "has"
+    BOOKS {
+        integer id PK
+        text title
+        text author
+        integer pages
+        text status
+    }
+    TAGS {
+        integer id PK
+        text name
+        text key UK
+    }
+    BOOK_TAGS {
+        integer book_id PK,FK
+        integer tag_id PK,FK
+    }
+    READING_SESSIONS {
+        integer id PK
+        integer book_id FK
+        text date
+        integer pages
+    }

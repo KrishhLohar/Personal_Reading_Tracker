@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="365" viewBox="0 0 780 365" role="img" aria-labelledby="title">
+  <title id="title">SQLite reading tracker entity relationships</title>
+  <rect width="780" height="365" rx="14" fill="#f7f5ef"/>
+  <g stroke="#55745d" stroke-width="2" fill="none">
+    <path d="M246 105h288 M246 280h288 M151 175v41h355v64h28"/>
+  </g>
+  <g fill="#fffefa" stroke="#b1b4a7">
+    <rect x="26" y="25" width="220" height="150" rx="8"/>
+    <rect x="534" y="25" width="220" height="150" rx="8"/>
+    <rect x="26" y="230" width="220" height="110" rx="8"/>
+    <rect x="534" y="230" width="220" height="110" rx="8"/>
+  </g>
+  <g fill="#203e34" font-family="system-ui, sans-serif" font-size="17" font-weight="bold">
+    <text x="42" y="53">Books</text>
+    <text x="550" y="53">Reading sessions</text>
+    <text x="42" y="258">Tags</text>
+    <text x="550" y="258">Book tags</text>
+  </g>
+  <g fill="#242d26" font-family="monospace" font-size="14">
+    <text x="42" y="79">id (PK)</text>
+    <text x="42" y="100">title, author</text>
+    <text x="42" y="121">pages, status</text>
+    <text x="550" y="79">id (PK)</text>
+    <text x="550" y="100">book_id (FK)</text>
+    <text x="550" y="121">date, pages</text>
+    <text x="42" y="283">id (PK)</text>
+    <text x="42" y="304">name, key (unique)</text>
+    <text x="550" y="283">book_id (PK, FK)</text>
+    <text x="550" y="304">tag_id (PK, FK)</text>
+    <text x="257" y="96">1</text><text x="484" y="96">0..*</text>
+    <text x="257" y="271">1</text><text x="465" y="271">0..*</text>
+    <text x="157" y="199">1</text><text x="512" y="260">0..*</text>
+  </g>
+</svg>

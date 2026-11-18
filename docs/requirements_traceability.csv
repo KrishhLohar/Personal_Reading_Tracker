@@ -1,0 +1,6 @@
+requirement_id,feature,component,task,handbook_test,direct_evidence,status
+R2-01,Add and edit books,Store.save_book and Library,D2-03,T2-01,Validation and atomic edit tests plus browser book workflow,Passed
+R2-02,Maintain independent tags,Store.save_tag and book_tags and Tags,D2-03,T2-02,Multi-tag aggregation test plus browser tag creation rename and assignment,Passed
+R2-03,Record dated reading sessions,Store.log and session dialog,D2-03,T2-03,Calendar validation and concurrent duplicate tests plus browser logging,Passed
+R2-04,Show history monthly totals and completed view,Store.snapshot and browser pages,D2-03,T2-04,Month boundary ordering and explicit status tests plus browser reports,Passed
+R2-05,Persist and validate data,SQLite transactions and Store rules,D2-03,T2-05,Process and browser server restarts plus validation and recovery tests,Passed
